@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Fourier Circles</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+        <style>
+            body {background-color: black;}
+            div {color: white;}
+        </style>
+
+    </head>
+    <body>
+        <div class="container" style="padding: 5px;">
+            <div class="row" style="display: flex;">
+                <div class-"col-lg-3" style="">
+                    Number of circles:              <input type="text"     class="form-control"     id="numCircles_input" value="4"     ><br>
+                    Rotation rate:                  <input type="text"     class="form-control"     id="rotRate_input"    value="500"   ><br>
+                    Maximum radius:                 <input type="text"     class="form-control"     id="max_radius_input" value="50"    ><br>
+                    Minimum radius:                 <input type="text"     class="form-control"     id="min_radius_input" value="50"    ><br>
+                    Line color:                     <input type="text"     class="form-control"     id="line_color_input" value="cyan"  ><br>
+                    All one direction:              <input type="checkbox" class="form-check-input" id="one_direction_sucks_input"      ><br>
+                    No randomized rotation speed:   <input type="checkbox" class="form-check-input" id="no_rotation_randomization_input"><br>
+                    Hide lines:                     <input type="checkbox" class="form-check-input" id="hide_lines_input"               ><br>
+                    Hide circles:                   <input type="checkbox" class="form-check-input" id="hide_circles_input"             ><br>
+
+                    <button class="btn btn-block btn-info" id="changesettings_button" onclick="changeSettings()">Change settings</button>
+                    <button class="btn btn-block btn-info" id="repeatpattern_button"  onclick="clearCanvas()"   >Repeat Pattern </button>
+                </div>
+            
+                <div class="col-lg-9">
+                    <canvas id="myCanvas" crossOrigin="anonymous" style="display: flex;margin: 0 auto;border: 3px solid black;" width="800" height="600">
+                        Canvas not supported by your browser
+                    </canvas>
+                    Fourier Circles by Michael Wilkie
+                </div>
+            </div>
+        </div>
+        <script src="point.js"          ></script>
+        <script src="circle.js"         ></script>
+        <script src="line.js"           ></script>
+        <script src="camera.js"         ></script>
+        <script src="colors.js"         ></script>
+        <script src="fourier_func.js"   ></script>
+    </body>
+</html>
